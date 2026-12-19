@@ -1,0 +1,97 @@
+
+.ss-chat-launcher {
+    position: fixed !important;
+    right: 25px !important;
+    bottom: 25px !important;
+    z-index: 999999 !important;
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #7257e8, #a16be9);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(91, 65, 190, 0.35);
+}
+
+.ss-launcher-face {
+    font-size: 27px;
+    display: inline-block;
+    animation: syncyDance 1s ease-in-out infinite;
+    transform-origin: center bottom;
+}
+
+.ss-launcher-label {
+    white-space: nowrap;
+}
+
+.ss-chat-panel {
+    position: fixed !important;
+    right: 25px !important;
+    bottom: 95px !important;
+    z-index: 999998 !important;
+    width: 350px;
+    max-width: calc(100vw - 30px);
+    height: 480px;
+    max-height: calc(100vh - 130px);
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 12px 45px rgba(35, 25, 80, 0.2);
+    overflow: hidden;
+    border: 1px solid #eee8ff;
+    color: #292344;
+}
+
+.ss-chat-panel[hidden] {
+    display: none !important;
+}
+
+.ss-chat-panel button {
+    cursor: pointer;
+}
+
+.ss-chat-panel input,
+.ss-chat-panel textarea {
+    font-family: inherit;
+}
+
+.ss-bot-avatar {
+    display: inline-block;
+    animation: syncyDance 1s ease-in-out infinite;
+    transform-origin: center bottom;
+}
+
+@keyframes syncyDance {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    20% {
+        transform: translateY(-5px) rotate(-12deg);
+    }
+    40% {
+        transform: translateY(0) rotate(12deg);
+    }
+    60% {
+        transform: translateY(-4px) rotate(-10deg);
+    }
+    80% {
+        transform: translateY(0) rotate(10deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .ss-chat-launcher {
+        right: 15px !important;
+        bottom: 15px !important;
+    }
+
+    .ss-chat-panel {
+        right: 10px !important;
+        bottom: 85px !important;
+        width: calc(100vw - 20px);
+    }
+}
