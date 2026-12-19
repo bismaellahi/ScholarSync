@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/config/bootstrap.php'; if(logged_in())go('dashboard.php');go('login.php');
